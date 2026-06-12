@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Stopwatch</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+    
+<div class="container">
+
+<h1>⏱ Premium Stopwatch</h1>
+
+<div class="ring-container">
+
+<svg width="250" height="250">
+
+<circle
+cx="125"
+cy="125"
+r="110"
+class="bg-ring"
+/>
+
+<circle
+cx="125"
+cy="125"
+r="110"
+class="progress-ring"
+id="progressRing"
+/>
+
+</svg>
+
+<div
+class="time"
+id="display">
+
+00:00:00.000
+
+</div>
+
+</div>
+
+<div class="controls">
+
+<button onclick="startTimer()">
+▶ Start
+</button>
+
+<button onclick="pauseTimer()">
+⏸ Pause
+</button>
+
+<button onclick="addLap()">
+🏁 Lap
+</button>
+
+<button onclick="resetTimer()">
+🔄 Reset
+</button>
+
+</div>
+
+<div class="controls">
+
+<button onclick="changeTheme()">
+🎨 Theme
+</button>
+
+<button onclick="downloadLaps()">
+📥 Export
+</button>
+
+<button onclick="toggleFullscreen()">
+🖥 Fullscreen
+</button>
+
+</div>
+
+<div class="stats">
+
+<h2>📊 Statistics</h2>
+
+<p>
+Total Laps:
+<span id="totalLaps">0</span>
+</p>
+
+<p>
+Fastest Lap:
+<span id="fastestLap">--</span>
+</p>
+
+<p>
+Slowest Lap:
+<span id="slowestLap">--</span>
+</p>
+
+<p>
+Average Lap:
+<span id="averageLap">--</span>
+</p>
+
+</div>
+
+<div
+class="achievement"
+id="achievement">
+</div>
+
+<div class="laps">
+
+<h2>🏁 Lap History</h2>
+
+<div id="lapContainer">
+
+</div>
+
+</div>
+
+<div class="chart-box">
+
+<canvas id="lapChart">
+
+</canvas>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
